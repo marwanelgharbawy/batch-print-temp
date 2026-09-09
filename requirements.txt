@@ -1,0 +1,5 @@
+# Preferred image-based implementation (Windows only).
+# Original deployed versions were not recorded; these are not a historical lockfile.
+PyMuPDF
+Pillow>=9.1
+pywin32; sys_platform == "win32"

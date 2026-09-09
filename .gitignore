@@ -1,0 +1,17 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated executable packages and build output
+build/
+dist/
+*.exe
+*.spec
+
+# Local configuration and document inputs
+.env
+.env.*
+!.env.example
+local-documents/
